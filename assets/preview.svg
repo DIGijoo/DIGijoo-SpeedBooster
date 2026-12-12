@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Tahoma, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07333a"/><stop offset="1" stop-color="#041e23"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1050" cy="80" r="260" fill="#ffb454" opacity="0.10"/><circle cx="120" cy="560" r="220" fill="#3fe0c5" opacity="0.08"/>
+<g transform="translate(800,120)"><rect width="300" height="390" rx="30" fill="#0c3a42" stroke="rgba(122,224,205,.25)"/>
+<path d="M168 45 L82 215 L138 215 L118 345 L222 160 L164 160 Z" fill="#ffb454"/>
+<text x="150" y="385" fill="#8fb9b1" font-size="19" text-anchor="middle">سبک‌تر · سریع‌تر · روان‌تر</text></g>
+<text x="720" y="215" fill="#eaf7f3" font-size="64" font-weight="bold" text-anchor="end">سرعت‌یار دیجی‌جو</text>
+<text x="720" y="285" fill="#ffb454" font-size="30" text-anchor="end">مرورگر سبک، سایت سریع</text>
+<text x="720" y="345" fill="#8fb9b1" font-size="23" text-anchor="end">مسدودکردن ردیاب‌ها + پیش‌بارگذاری لینک‌ها</text>
+<text x="720" y="390" fill="#8fb9b1" font-size="23" text-anchor="end">خواباندن تب‌های بیکار و آزادکردن رم</text>
+<text x="720" y="480" fill="#3fe0c5" font-size="24" font-weight="bold" text-anchor="end">ساخته‌شده توسط دیجی‌جو | DIGijoo</text>
+</svg>

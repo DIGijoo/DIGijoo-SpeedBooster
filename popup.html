@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>سرعت‌یار دیجی‌جو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <span class="mark">⚡</span>
+  <div><h1>سرعت‌یار <small>دیجی‌جو</small></h1><p>مرورگر سبک‌تر، سایت‌ها سریع‌تر</p></div>
+</header>
+
+<section class="stats">
+  <div><b id="stTabs">—</b><span>تب باز</span></div>
+  <div><b id="stDiscarded">—</b><span>تب خوابیده</span></div>
+  <div><b id="stBlocked">—</b><span>ردیاب مسدودشده</span></div>
+</section>
+
+<section class="card">
+  <label class="row"><span>🛡️ مسدودکردن ردیاب و تبلیغات سنگین<small>صفحه‌ها سبک‌تر و سریع‌تر باز می‌شوند</small></span>
+    <input type="checkbox" id="trackers" class="switch"></label>
+  <label class="row"><span>🚀 پیش‌بارگذاری لینک‌ها<small>وقتی موس روی لینک می‌رود، صفحه آماده می‌شود</small></span>
+    <input type="checkbox" id="prefetch" class="switch"></label>
+  <label class="row"><span>🖼️ تنبل‌بارگذاری عکس و ویدیو<small>رسانه‌های پایین صفحه دیرتر بارگذاری می‌شوند</small></span>
+    <input type="checkbox" id="lazy" class="switch"></label>
+  <label class="row"><span>📉 حالت کم‌مصرف<small>عکس، ویدیو و فونت بارگذاری نمی‌شود؛ برای اینترنت ضعیف</small></span>
+    <input type="checkbox" id="dataSaver" class="switch"></label>
+  <div class="row"><span>💤 خواباندن خودکار تب‌های بیکار<small>رم آزاد می‌شود و مرورگر روان‌تر کار می‌کند</small></span>
+    <select id="suspendMin">
+      <option value="0">خاموش</option><option value="5">۵ دقیقه</option>
+      <option value="15">۱۵ دقیقه</option><option value="30">۳۰ دقیقه</option><option value="60">۱ ساعت</option>
+    </select></div>
+</section>
+
+<button id="suspendAll" class="primary">💤 همین حالا همهٔ تب‌های بیکار را بخوابان</button>
+<p id="msg" class="msg"></p>
+
+<section class="promo">
+  <h2>دیجی‌جو را دنبال کنید</h2>
+  <div class="promo-grid">
+    <a href="https://www.aparat.com/DIGijoo" target="_blank">▶️ آپارات</a>
+    <a href="https://www.youtube.com/@DIGijoo-ai" target="_blank">📺 یوتیوب</a>
+    <a href="https://t.me/DIGijoo_AI" target="_blank">✈️ تلگرام</a>
+    <a href="https://ble.ir/DIGijoo" target="_blank">💬 بله</a>
+    <a href="https://rubika.ir/DIGijoo" target="_blank">🟣 روبیکا</a>
+    <a href="https://bioe.ir/digijoo" target="_blank">🔗 همهٔ لینک‌ها</a>
+  </div>
+  <a class="donate" href="https://donito.me/tahabavand" target="_blank">❤️ حمایت مالی از دیجی‌جو</a>
+  <p class="foot">ساخته‌شده توسط <b>دیجی‌جو | DIGijoo</b> — نسخهٔ ۱.۰.۰</p>
+</section>
+<script src="popup.js"></script>
+</body>
+</html>
