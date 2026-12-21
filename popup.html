@@ -20,6 +20,18 @@
   <div><b id="stBlocked">—</b><span>ردیاب مسدودشده</span></div>
 </section>
 
+<section class="card site-card">
+  <div class="row"><span>🌐 سایت فعلی<small id="siteHost">—</small></span>
+    <label class="wl"><input type="checkbox" id="whitelistSite" class="switch"><span>لیست سفید</span></label></div>
+  <p class="site-note">سایت لیست سفید از مسدودکردن ردیاب و خواباندن خودکار معاف است؛ اگر سایتی با سرعت‌یار خراب شد، این را روشن کنید.</p>
+</section>
+
+<div id="donateBanner" class="donate-banner" hidden>
+  <span id="donateText"></span>
+  <a href="https://donito.me/tahabavand" target="_blank">❤️ حمایت مالی</a>
+  <button id="donateClose" title="بستن">✕</button>
+</div>
+
 <section class="card">
   <label class="row"><span>🛡️ مسدودکردن ردیاب و تبلیغات سنگین<small>صفحه‌ها سبک‌تر و سریع‌تر باز می‌شوند</small></span>
     <input type="checkbox" id="trackers" class="switch"></label>
@@ -36,7 +48,10 @@
     </select></div>
 </section>
 
-<button id="suspendAll" class="primary">💤 همین حالا همهٔ تب‌های بیکار را بخوابان</button>
+<div class="btn-row">
+  <button id="suspendAll" class="primary">💤 خواباندن تب‌های بیکار</button>
+  <button id="wakeAll" class="ghost">☀️ بیدارکردن همه</button>
+</div>
 <p id="msg" class="msg"></p>
 
 <section class="promo">
@@ -50,7 +65,7 @@
     <a href="https://bioe.ir/digijoo" target="_blank">🔗 همهٔ لینک‌ها</a>
   </div>
   <a class="donate" href="https://donito.me/tahabavand" target="_blank">❤️ حمایت مالی از دیجی‌جو</a>
-  <p class="foot">ساخته‌شده توسط <b>دیجی‌جو | DIGijoo</b> — نسخهٔ ۱.۰.۰</p>
+  <p class="foot">ساخته‌شده توسط <b>دیجی‌جو | DIGijoo</b> — نسخهٔ ۱.۱.۰</p>
 </section>
 <script src="popup.js"></script>
 </body>

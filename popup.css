@@ -28,3 +28,15 @@ select{font:inherit;color:var(--ink);background:#082f36;border:1px solid var(--l
 .promo-grid a:hover{border-color:var(--acc);color:var(--acc)}
 .donate{display:block;text-align:center;margin-top:9px;padding:10px;border-radius:11px;background:linear-gradient(135deg,#ff5c7a,#ff8a5c);color:#fff;font-weight:800;font-size:12.5px;text-decoration:none}
 .foot{font-size:10.5px;color:var(--mut);text-align:center;margin-top:9px}
+
+.site-card{padding-bottom:11px}
+.site-note{font-size:10.5px;color:var(--mut);line-height:1.9}
+.wl{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--mut);cursor:pointer}
+.btn-row{display:flex;gap:8px}
+.btn-row .primary{flex:1}
+.ghost{font:inherit;font-weight:700;font-size:12.5px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:13px;padding:13px 15px;cursor:pointer;transition:.2s}
+.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.donate-banner{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,rgba(255,92,122,.16),rgba(255,138,92,.12));border:1px solid rgba(255,122,104,.4);border-radius:13px;padding:10px 12px;font-size:11.5px;line-height:1.8}
+.donate-banner span{flex:1}
+.donate-banner a{color:#ffb4a2;font-weight:800;text-decoration:none;white-space:nowrap}
+.donate-banner button{background:none;border:0;color:var(--mut);cursor:pointer;font-size:12px}
